@@ -1,12 +1,11 @@
 <!-- Profile README for github.com/kurdev2020 -->
 
-<a href="#">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0b486b,100:f56217&height=200&section=header&text=Amanj%20Bohloulzadeh&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Senior%20React%20Native%20%26%20Frontend%20Engineer&descSize=18&descAlignY=58" alt="header" />
-</a>
+<h1 align="center">Amanj Bohloulzadeh</h1>
+<h3 align="center">Senior React Native &amp; Frontend Engineer</h3>
 
 <p align="center">
   <a href="https://github.com/kurdev2020">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=800&color=F56217&center=true&vCenter=true&width=600&lines=React+Native+Developer+%7C+6%2B+years;Mobile+architecture+for+iOS+%26+Android;TypeScript+%E2%80%A2+Expo+%E2%80%A2+Firebase+%E2%80%A2+WebRTC;One+codebase.+Both+platforms.+Shipped." alt="typing" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=F56217&center=true&vCenter=true&width=600&lines=React+Native+Developer+%7C+6%2B+years;Mobile+architecture+for+iOS+%26+Android;TypeScript+%E2%80%A2+Expo+%E2%80%A2+Firebase+%E2%80%A2+WebRTC;One+codebase.+Both+platforms.+Shipped." alt="typing" />
   </a>
 </p>
 
@@ -93,4 +92,4 @@ codebase, both platforms.
   <a href="#"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white" /></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:f56217,100:0b486b&height=120&section=footer" alt="footer" />
+<p align="center"><i>Open to React Native / Frontend roles — remote or Dushanbe.</i></p>
