@@ -28,7 +28,7 @@ codebase, both platforms.
 - 🚀 Specialise in **React Native + Expo**, real-time (**WebRTC / Twilio**) and **geospatial** (Mapbox) apps
 - ⚡ Track record: +30–60% performance gains, –25% dev time with AI-assisted workflows
 - 🧩 Comfortable across the stack — **Node.js / NestJS**, **Firebase**, REST & GraphQL
-- 🌍 Persian / Tajik / English — remote-native, cross-functional teams
+- 🌍 Kurdish / Persian / English — remote-native, cross-functional teams
 - 💬 Ask me about **mobile architecture, performance, and shipping fast**
 
 ---
